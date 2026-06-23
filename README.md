@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# pulse-landing-page
+🚀 Modern landing page for Pulse — AI-powered email marketing platform. Showcases features, pricing, and onboarding with a sleek responsive design.
+>>>>>>> 76228e3a4b7e427882e52b2770c5cdd61eb8d5ff
